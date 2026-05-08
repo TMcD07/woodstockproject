@@ -1,0 +1,10 @@
+ul {
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+    background-color: black;
+}
+
+li {
+    padding: 5px;
+}
